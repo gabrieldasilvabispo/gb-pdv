@@ -16,6 +16,10 @@ Sistema de ponto de venda (PDV) e controle de estoque desenvolvido em Java Swing
 |---|---|---|
 | ![Tela principal](docs/Main.png) | ![Clientes](docs/frmCliente.png) | ![Fornecedores](docs/frmFornecedor.png) |
 
+| Produtos |
+|---|
+| ![Produtos](docs/frmProduto.png) |
+
 ## Tecnologias
 
 - Java 17 com Swing
